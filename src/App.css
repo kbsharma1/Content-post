@@ -1,0 +1,88 @@
+/* Container for all cards */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* space between cards */
+  justify-content: flex-start;
+  margin: 20px;
+}
+
+/* Individual card */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 21vw;
+  /* width: calc(16% - 16px); ~6 cards per row with gap */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 12px;
+  box-sizing: border-box;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image inside card */
+.post-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+/* Title */
+.card h1 {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+/* Body */
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 4px 0;
+}
+
+/* Read more link */
+.read-more {
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: auto; /* pushes it to bottom of card */
+  font-size: 14px;
+}
+
+.post-entry{
+  margin-top: "20px";
+  padding: "20px";
+  border: "1px solid #ddd";
+  border-radius: "8px";
+  max-width: "600px";
+}
+
+ 
+@media (max-width: 750px) {
+  .card {
+    /* width: calc(20% - 16px); 5 cards per row */
+    width: 28vw;
+  }
+}
+
+@media (max-width: 610px) {
+  .card {
+    /* width: calc(33.33% - 16px); 3 cards per row */
+    width: 41vw;
+  }
+}
+
+@media (max-width: 450px) {
+  .card {
+    /* width: calc(50% - 16px); 2 cards per row */
+    width: 85vw;
+  }
+}
